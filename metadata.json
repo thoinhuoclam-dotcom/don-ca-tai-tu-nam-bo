@@ -1,0 +1,8 @@
+{
+  "name": "Đờn Ca Tài Tử Nam Bộ — Triển Lãm Văn Hóa",
+  "description": "Triển lãm văn hóa tương tác và trò chơi trắc nghiệm 10 câu hỏi giới thiệu nghệ thuật Đờn Ca Tài Tử Nam Bộ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
